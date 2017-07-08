@@ -1,4 +1,5 @@
 ### Exemplos de inquéritos básicos
+---
 
 - 6 partidos mais financiados.  
 ```
